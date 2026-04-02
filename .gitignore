@@ -1,0 +1,19 @@
+# Environment variables
+.env
+
+# Virtual environment
+.venv/
+.venv/Scripts/pyvenv.cfg
+
+# Python cache
+__pycache__/
+*.pyc
+
+# IDE settings
+.idea/
+
+    #.env → APIキーを守る
+    #.venv/ → 仮想環境を上げない
+    #__pycache__/ → Pythonのキャッシュを上げない
+     #.idea/ → PyCharmの個人設定を上げない
+    #*.pyc → コンパイル済みファイルを上げない
